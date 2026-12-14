@@ -9,7 +9,6 @@ export function AddTodoForm() {
                 <input value={title} onChange={(event) => setTitle(event.target.value)} />
             </label>
             <p>入力中：{title}</p>
-            <p>今回は入力の確認まで。</p>
         </section>
     );
 }
